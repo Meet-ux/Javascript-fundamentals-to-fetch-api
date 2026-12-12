@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6f9;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    background-color: #202b3c;
+    color: white;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+/* Choices */
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 4rem;
+}
+
+.choice {
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    background-color: #dbeafe;
+    color: #202b3c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: 0.3s;
+}
+
+.choice:hover {
+    background-color: #93c5fd;
+    border-color: #2563eb;
+    transform: scale(1.08);
+}
+
+/* Scoreboard */
+.ScoreBoard {
+    display: flex;
+    justify-content: center;
+    gap: 5rem;
+    margin-top: 4rem;
+}
+
+#UserScore,
+#ComputerScore {
+    font-size: 1.5rem;
+    color: #202b3c;
+}
+
+#user-score,
+#computer-score {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+/* Result Message */
+#MessageContainer {
+    margin-top: 3rem;
+}
+
+#resultMessage {
+    display: inline-block;
+    background-color: #202b3c;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    font-size: 1.2rem;
+}
+
+/* Reset Button */
+#RstBtn {
+    margin-top: 2rem;
+    padding: 12px 28px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#RstBtn:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+}
